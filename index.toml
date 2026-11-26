@@ -156,6 +156,11 @@ hash = "c5065eb95756c6ce2354691430c09a936fa644e3d36ade7fe57727fbe8da8cfb"
 metafile = true
 
 [[files]]
+file = "mods/bundle-api-neoforge-1-1-0.pw.toml"
+hash = "af583c19ee0125cfcd8b76d3494759b14f00d76000a47909e12e3177a52fc58f"
+metafile = true
+
+[[files]]
 file = "mods/caelus-neoforge-7-0-1-1-21-1.pw.toml"
 hash = "0fff45d6fc390797e7c563f4a90ea5e6df36ba23d2acfa9f9194a5f3100389e5"
 metafile = true
@@ -357,6 +362,11 @@ metafile = true
 [[files]]
 file = "mods/integrated-api-neoforge-1-21-1-1-10-0.pw.toml"
 hash = "c6b63e37f370409e42bda3aed41c8ced187d204d3a344b5389915f69821d955e"
+metafile = true
+
+[[files]]
+file = "mods/iris-neoforge-1-8-14-beta-1-mc1-21-1.pw.toml"
+hash = "3ad00b715a33c9cf9e0fdf37c64518053ef1f994fa4a1b9f4b6950bc46812280"
 metafile = true
 
 [[files]]
@@ -725,4 +735,51 @@ metafile = true
 [[files]]
 file = "mods/zeta-1-1-41.pw.toml"
 hash = "f7301244ce470090cb38644f94a11e4ae39a5791b37f07f9dca2116f00684643"
+metafile = true
+
+[[files]]
+file = "resourcepacks/CreateSophBackpacks.zip"
+hash = "cb63a5a33c142ce588f1df020c7d4615f57f0e312064e03d4e7901060803905d"
+
+[[files]]
+file = "resourcepacks/Visual Titles 1.3.zip"
+hash = "7a08d58bc4c31767d08c98f0b824433eaa4b842b1dd8695e9e2b1d7ee856598b"
+
+[[files]]
+file = "resourcepacks/[1.6] Enhanced Boss Bars.zip"
+hash = "d468a0f675e4b934a7b3981a6dd4200404f328ce4db3dbc541ed752532fbaef7"
+
+[[files]]
+file = "resourcepacks/create-immersive-aircrafts-resource-pack-1-21-1-3-0.pw.toml"
+hash = "b5ded5e3b45391b7f2589bcf9c0af6cf13dc242e2e710cd95f178935d69d6479"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fancy-crops-v1-3.pw.toml"
+hash = "495573d770e288b1712fc0b336fdf0d8d73dbc9912165c08238da1c01534376f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/updated-aquaculture-1-1.pw.toml"
+hash = "b0c6045e93af3a336a7084d3b0551f10a58a6647019e539501d9550118242b1e"
+metafile = true
+
+[[files]]
+file = "resourcepacks/waystones-update-7.pw.toml"
+hash = "4f8a49a15cc90a3fde475e7f85e5163c01acfc5e743399089da45f4d6b39d9fd"
+metafile = true
+
+[[files]]
+file = "resourcepacks/xali-s-enchanted-book-v1-0-0.pw.toml"
+hash = "98910d3e5abe8dc55ac1a8ee53c0e2ae6b34edf84af6f53fd84fb12eb72bdedb"
+metafile = true
+
+[[files]]
+file = "resourcepacks/xali-s-potion-v1-2-0.pw.toml"
+hash = "00e907b89ddf49364d6d7adc71b4ee223c01f34bb3101af979cba458f13c2555"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementaryreimagined-r5-10.pw.toml"
+hash = "0f43d4b17c8fb66a9e06072770b4e7f7d533d362dc218d7d20aa37928171aae4"
 metafile = true

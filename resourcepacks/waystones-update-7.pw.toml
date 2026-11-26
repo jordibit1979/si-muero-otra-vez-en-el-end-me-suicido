@@ -1,0 +1,12 @@
+name = "Fresh Waystones Texture"
+filename = "waystones_update_7.zip"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "fd21263fae8605aa3ec1364f08f2a91d826ba64c"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 860903
+file-id = 9667393

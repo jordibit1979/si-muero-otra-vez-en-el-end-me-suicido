@@ -1,0 +1,12 @@
+name = "Towns and Towers"
+filename = "t_and_t-fabric-neoforge-1.13.11.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "8f00e36a11568c0b66bbdf5c0e9ee492e511b303"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 626761
+file-id = 8657120

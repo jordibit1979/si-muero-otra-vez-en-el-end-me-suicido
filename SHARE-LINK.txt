@@ -1,0 +1,1 @@
+https://brassworks.opnsoc.org/install?pack_url=https%3A%2F%2Fraw.githubusercontent.com%2Fjordibit1979%2Fsi-muero-otra-vez-en-el-end-me-suicido%2Fmain%2Fpack.toml&name=Si+muero+otra+vez+en+el+end+me+suicido&unsup=true&shared_by=dogekiller

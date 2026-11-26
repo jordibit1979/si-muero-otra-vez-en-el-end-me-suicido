@@ -1,0 +1,12 @@
+name = "Bosses of Mass Destruction [Forge | NeoForge]"
+filename = "BOMD-NeoForge-1.21-1.3.3.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "446ff63afb858ad49149d24b72541739de83d38d"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 941573
+file-id = 8448640

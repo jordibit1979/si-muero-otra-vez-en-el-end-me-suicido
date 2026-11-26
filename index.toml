@@ -61,18 +61,8 @@ hash = "8813c20123673d1ec1191e0bf9e9b9911e2f0dd0631a6d9748a48b2bcc9c2171"
 metafile = true
 
 [[files]]
-file = "mods/archers-neoforge-3-1-3-1-21-1.pw.toml"
-hash = "239a32916f39b0905112dcc4e78e4185e6711e26a47a8952a5ea875a1633eb0a"
-metafile = true
-
-[[files]]
 file = "mods/architectury-13-0-12-neoforge.pw.toml"
 hash = "c312431871387004020738430854e6a8752a5e3e4dc677c691b1eb2f2a9b5d52"
-metafile = true
-
-[[files]]
-file = "mods/armor-model-api-neoforge-1-1-0-1-21-1.pw.toml"
-hash = "b069f54e389738893e13b698be330bdbe843a5e0e1fcb095b26f6935e5ec5337"
 metafile = true
 
 [[files]]
@@ -126,11 +116,6 @@ hash = "378144e9635670fa7934b31b29e982a513d9b21c7a03c6068e351bca2d7731cb"
 metafile = true
 
 [[files]]
-file = "mods/biomesoplenty-neoforge-1-21-1-21-1-0-14.pw.toml"
-hash = "4d1d47302a0cea3c36f5512ec332b95e0bccc2a62872d06ed56316fa0ed60c2e"
-metafile = true
-
-[[files]]
 file = "mods/block-factorys-bosses-2-1-2-neo-1-21-1.pw.toml"
 hash = "388c9d6f672334953ead0a4319fe936ebcfc0d92f4646511dba15ed9ca7b9393"
 metafile = true
@@ -153,11 +138,6 @@ metafile = true
 [[files]]
 file = "mods/born-in-chaos-neoforge-1-21-1-1-7-6.pw.toml"
 hash = "c5065eb95756c6ce2354691430c09a936fa644e3d36ade7fe57727fbe8da8cfb"
-metafile = true
-
-[[files]]
-file = "mods/bundle-api-neoforge-1-1-0.pw.toml"
-hash = "af583c19ee0125cfcd8b76d3494759b14f00d76000a47909e12e3177a52fc58f"
 metafile = true
 
 [[files]]
@@ -440,6 +420,11 @@ hash = "737bb424e621f3044c78672f3ab611b23a58e10eb74947a5524e65dff277e40c"
 metafile = true
 
 [[files]]
+file = "mods/lithostitched-1-8-1-neoforge-21-1.pw.toml"
+hash = "c91e8799a24abc3d61c7e76b13c702deb156013005cf9f3627f0fa52b46dc9ec"
+metafile = true
+
+[[files]]
 file = "mods/lodestone-1-21-1-1-8-2.pw.toml"
 hash = "cb2ccd2f1efc0374a593aebbde7c2b14a2271a64c33d1a6a47a087625df24a07"
 metafile = true
@@ -589,11 +574,6 @@ hash = "31d216823c701d9f25b02bc8893c1d98206726cbdd00f65808510eb2c107644c"
 metafile = true
 
 [[files]]
-file = "mods/rogues-neoforge-3-1-3-1-21-1.pw.toml"
-hash = "fc0be4a9c30229db74e2950bd73a179e7e88d065fdded47d4f69d57a05e227de"
-metafile = true
-
-[[files]]
 file = "mods/searchables-neoforge-1-21-1-1-0-2.pw.toml"
 hash = "d6fac9ad1d3325754983e853512f5f3b5a8d2cd6f9471ad65f29b7495ea7247e"
 metafile = true
@@ -660,6 +640,11 @@ metafile = true
 [[files]]
 file = "mods/terrablender-neoforge-1-21-1-4-1-0-8.pw.toml"
 hash = "0280d95724181161844038863691b723e020c49a63dc7db2ce67a1c9e20c1add"
+metafile = true
+
+[[files]]
+file = "mods/terralith-1-21-x-v2-6-2.pw.toml"
+hash = "c70305c5e410516d4e91e724dff42a354e87f2991d0a65e6c05ca4e97c14734d"
 metafile = true
 
 [[files]]

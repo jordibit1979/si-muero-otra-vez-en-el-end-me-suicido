@@ -146,11 +146,6 @@ hash = "0fff45d6fc390797e7c563f4a90ea5e6df36ba23d2acfa9f9194a5f3100389e5"
 metafile = true
 
 [[files]]
-file = "mods/carryon-neoforge-1-21-1-2-2-6-13.pw.toml"
-hash = "42590125d5744f49a5b920dab1a2fa51aa6a49b701736b3535ed2fec0d0c9bd2"
-metafile = true
-
-[[files]]
 file = "mods/cerbonsapi-neoforge-1-21-1-3-0.pw.toml"
 hash = "b11fdd1b07b8b2a90d682129eb6ecc909a1fc876d46450445fe384489e3f7749"
 metafile = true
@@ -350,11 +345,6 @@ hash = "3ad00b715a33c9cf9e0fdf37c64518053ef1f994fa4a1b9f4b6950bc46812280"
 metafile = true
 
 [[files]]
-file = "mods/ironchest-1-21-neoforge-16-0-7.pw.toml"
-hash = "9613917bbda16ceff24603b3d594f80e9e276aed8447e25641e020dc3cfbdeb7"
-metafile = true
-
-[[files]]
 file = "mods/jade-1-21-1-neoforge-15-10-6.pw.toml"
 hash = "3352e142ca4e18787d921df21a9e53239152ecad982787412959cc5d00efb701"
 metafile = true
@@ -427,11 +417,6 @@ metafile = true
 [[files]]
 file = "mods/lodestone-1-21-1-1-8-2.pw.toml"
 hash = "cb2ccd2f1efc0374a593aebbde7c2b14a2271a64c33d1a6a47a087625df24a07"
-metafile = true
-
-[[files]]
-file = "mods/lootintegrations-1-21-1-4-9.pw.toml"
-hash = "8c1953309acafe268131e2b9556400ae13df052379884161ec769301fd894b00"
 metafile = true
 
 [[files]]

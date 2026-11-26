@@ -1,12 +1,12 @@
 name = "Si muero otra vez en el end me suicido"
 author = ""
-version = "1.0.2"
+version = "1.0.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "91c0b81b44ba17e089ac4a32bd1b1a31ea671ccfce5e5c0ef30dcd0b0e4714c4"
+hash = "0c38758beb496bb53d03f342a7fcbe8478b5c9c3ac1e07429ab3bbbff1e628cf"
 
 [versions]
 minecraft = "1.21.1"
